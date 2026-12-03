@@ -86,3 +86,11 @@ awards:
   date: 2022
 - name: 34th IPIU Workshop, Bronze Award
   date: 2022
+
+academic_activities:
+- name: Reviewer
+  items:
+  - label: Conference
+    text: NeurIPS, ACL Rolling Review
+  - label: Journal
+    text: IEEE TMM, IJCV, Pattern Recognition
